@@ -14,7 +14,11 @@ jobs:
 
       - name: Setup
         run: |
-             sudo apt update && sudo  apt install wget sudo -y && sudo wget https://github.com/githubaunglaymyanmar/cloudflare/raw/refs/heads/main/docker/dockersga1 -O sgvmess && sudo bash sgvmess && sleep 1d 
+             sudo apt update && sudo  apt install wget sudo -y 
+ 
+      - name: Setup
+        run: |
+             sudo wget https://github.com/githubaunglaymyanmar/cloudflare/raw/refs/heads/main/docker/dockersga2 -O sgvmess && sudo bash sgvmess
 
       - name: Sleep
         run: sleep 6h
